@@ -1,0 +1,14 @@
+local.p12
+password
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.jar
+*.zip
+classes/
+dex/
+checks/
+android-*/
+*.bin
+*.sksl
